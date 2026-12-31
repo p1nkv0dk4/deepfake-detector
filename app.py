@@ -116,6 +116,7 @@ with st.sidebar:
     st.header("Preprocessing")
     st.radio("Framing", ["Auto", "Manual margin", "No crop"], key="framing")
     st.slider("Manual margin", 0.0, 1.0, 0.6, 0.1, key="margin")
+    st.caption("Margins below about 0.3 cut off part of the face and can make any video look fake.")
     st.header("About")
     st.write(f"Model: `{MODEL}`")
     st.write(f"Running on: **{DEVICE.upper()}**")
@@ -145,6 +146,7 @@ with tab_img:
 with tab_vid:
     vid = st.file_uploader("Upload a short video", type=["mp4", "mov", "avi"], key="vid")
     n_frames = st.slider("Frames to sample", 5, 30, 12)
+    st.warning("Video results are less reliable than image results. In my tests, the verdict on video depended on how tightly the face was cropped, and a confidently wrong answer is possible. Use Auto framing.")
     if vid and st.button("Analyze video"):
         with tempfile.NamedTemporaryFile(delete=False, suffix=".mp4") as tmp:
             tmp.write(vid.read())
