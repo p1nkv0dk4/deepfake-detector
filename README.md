@@ -3,6 +3,7 @@
 A web app that predicts whether a face in an image or short video is **real or AI-manipulated**, with a confidence score.
 
 **Live app:** https://deepfake-detector-67.streamlit.app/
+
 **Demo video:** https://drive.google.com/file/d/1lq47sxgh2cPvIAL-cQPSVLg3nJTSQvEV/view?usp=sharing
 
 ## How it works
