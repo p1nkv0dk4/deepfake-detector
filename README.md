@@ -52,8 +52,6 @@ Confusion matrices: `cm_dima806.png`, `cm_prithiv.png`. Per-image scores: `resul
 - **Framing matters.** A tight crop (margin 0.2) flagged a real video as 99.7% fake. Video results are less reliable than image results.
 - **Limited testing.** Benchmark images are tight face crops, possibly similar to the training data, and only a few videos were tested.
 
-The output is evidence, not proof.
-
 ## Run locally
 
 ```bash
