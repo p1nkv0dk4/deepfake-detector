@@ -42,6 +42,10 @@ Confusion matrices: `cm_dima806.png`, `cm_prithiv.png`. Per-image scores: `resul
 | AI-generated #1 | 0.2% | 96.2% | 0.2% | 0.8% |
 | Real selfie | 0.0% | **99.7%** | 0.1% | 0.3% |
 
+| dima806 (used in the app) | prithivMLmods (inverted) |
+|---|---|
+| ![dima806](cm_dima806.png) | ![prithiv](cm_prithiv.png) |
+
 ## Limitations
 
 - **Confident misses happen.** One AI-generated video scored below 1% fake at every sensible framing, possibly because it came from a newer generator (unverified).
